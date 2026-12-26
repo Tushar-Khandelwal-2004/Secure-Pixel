@@ -1,0 +1,8 @@
+{
+  "name": "securepixel",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "benchmark": "python benchmarks/run_benchmarks.py"
+  }
+}
